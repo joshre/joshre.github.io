@@ -14,20 +14,20 @@ bg: bg-white
 
     <div>
       <div class="mb-4 aspect-square bg-neutral-50">
-        <img src="/images/feif/nw_1.jpg" alt="Natural vegetable-tanned leather wallet with hand stitching" class="h-full w-full object-cover" id="main-image">
+        <img src="/images/feif/nw_1.jpg" class="h-full w-full object-cover" id="main-image">
       </div>
       <div class="grid grid-cols-4 gap-3">
         <button class="aspect-square bg-neutral-50 ring-2 ring-neutral-900 ring-offset-2" onclick="document.getElementById('main-image').src='/images/feif/nw_1.jpg'; updateThumbs(this)">
-          <img src="/images/feif/nw_1.jpg" alt="Open view" class="h-full w-full object-cover">
+          <img src="/images/feif/nw_1.jpg" class="h-full w-full object-cover">
         </button>
         <button class="aspect-square bg-neutral-50" onclick="document.getElementById('main-image').src='/images/feif/nw_2.jpg'; updateThumbs(this)">
-          <img src="/images/feif/nw_2.jpg" alt="Closed" class="h-full w-full object-cover">
+          <img src="/images/feif/nw_2.jpg" class="h-full w-full object-cover">
         </button>
         <button class="aspect-square bg-neutral-50" onclick="document.getElementById('main-image').src='/images/feif/nw_3.jpg'; updateThumbs(this)">
-          <img src="/images/feif/nw_3.jpg" alt="Stitching" class="h-full w-full object-cover">
+          <img src="/images/feif/nw_3.jpg" class="h-full w-full object-cover">
         </button>
         <button class="aspect-square bg-neutral-50" onclick="document.getElementById('main-image').src='/images/feif/nw_4.jpg'; updateThumbs(this)">
-          <img src="/images/feif/nw_4.jpg" alt="Interior" class="h-full w-full object-cover">
+          <img src="/images/feif/nw_4.jpg" class="h-full w-full object-cover">
         </button>
       </div>
     </div>

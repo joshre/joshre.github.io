@@ -14,14 +14,14 @@ bg: bg-white
 
     <div>
       <div class="mb-4 aspect-square bg-neutral-50">
-        <img src="/images/feif/db_1.jpg" alt="Dark vegetable-tanned leather belt with nickel buckle" class="h-full w-full object-cover" id="main-image">
+        <img src="/images/feif/db_1.jpg" class="h-full w-full object-cover" id="main-image">
       </div>
       <div class="grid grid-cols-2 gap-4">
         <button class="aspect-square bg-neutral-50 ring-2 ring-neutral-900 ring-offset-2" onclick="document.getElementById('main-image').src='/images/feif/db_1.jpg'; updateThumbs(this)">
-          <img src="/images/feif/db_1.jpg" alt="Full belt" class="h-full w-full object-cover">
+          <img src="/images/feif/db_1.jpg" class="h-full w-full object-cover">
         </button>
         <button class="aspect-square bg-neutral-50" onclick="document.getElementById('main-image').src='/images/feif/db_2.jpg'; updateThumbs(this)">
-          <img src="/images/feif/db_2.jpg" alt="Buckle detail" class="h-full w-full object-cover">
+          <img src="/images/feif/db_2.jpg" class="h-full w-full object-cover">
         </button>
       </div>
     </div>
