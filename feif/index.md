@@ -8,7 +8,7 @@ bg: bg-neutral-50
   <div class="mx-auto max-w-6xl px-6 py-24">
 
     <div class="mb-20 text-center">
-      <img src="/images/feif/Feif.svg" alt="Feif" class="mx-auto mb-8 h-8">
+      <img src="/images/feif/Feif.svg" class="mx-auto mb-8 h-8">
       <h1 class="mb-3 text-2xl font-normal text-neutral-900">Handmade Leather Goods</h1>
       <p class="text-neutral-500">Knoxville, Tennessee</p>
     </div>
@@ -17,7 +17,7 @@ bg: bg-neutral-50
 
       <a href="/feif/belt-natural" class="group block">
         <div class="mb-6 aspect-[4/3] overflow-hidden bg-white">
-          <img src="/images/feif/nb_1.jpg" alt="The 4-Rivet Leather Belt in Natural" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.02]">
+          <img src="/images/feif/nb_1.jpg" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.02]">
         </div>
         <div class="flex items-start justify-between">
           <div>
@@ -30,7 +30,7 @@ bg: bg-neutral-50
 
       <a href="/feif/belt-dark" class="group block">
         <div class="mb-6 aspect-[4/3] overflow-hidden bg-white">
-          <img src="/images/feif/db_1.jpg" alt="The 4-Rivet Leather Belt in Dark" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.02]">
+          <img src="/images/feif/db_1.jpg" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.02]">
         </div>
         <div class="flex items-start justify-between">
           <div>
@@ -43,7 +43,7 @@ bg: bg-neutral-50
 
       <a href="/feif/wallet-natural" class="group block">
         <div class="mb-6 aspect-[4/3] overflow-hidden bg-white">
-          <img src="/images/feif/nw_1.jpg" alt="Hand-Stitched Leather Wallet in Natural" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.02]">
+          <img src="/images/feif/nw_1.jpg" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.02]">
         </div>
         <div class="flex items-start justify-between">
           <div>
@@ -56,7 +56,7 @@ bg: bg-neutral-50
 
       <a href="/feif/wallet-dark" class="group block">
         <div class="mb-6 aspect-[4/3] overflow-hidden bg-white">
-          <img src="/images/feif/dw_1.jpg" alt="Hand-Stitched Leather Wallet in Dark" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.02]">
+          <img src="/images/feif/dw_1.jpg" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.02]">
         </div>
         <div class="flex items-start justify-between">
           <div>
