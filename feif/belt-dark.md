@@ -62,8 +62,6 @@ bg: bg-white
   </div>
 </div>
 
-<div hidden data-schema='{"@context":"https://schema.org","@type":"Product","name":"The 4-Rivet Leather Belt | Dark","description":"Natural vegetable-tanned leather belt with strong nickel hardware. Heavyweight leather. Oiled.","image":["https://joshre.com/images/feif/db_1.jpg","https://joshre.com/images/feif/db_2.jpg"],"sku":"LB-01-D","brand":{"@type":"Brand","name":"Feif"},"material":"Vegetable-tanned leather","color":"Dark Brown","offers":{"@type":"Offer","url":"https://joshre.com/feif/belt-dark","priceCurrency":"USD","price":"90.00","availability":"https://schema.org/InStock"}}'></div>
-<script src="/js/beaconed.js"></script>
 <script>
 function updateThumbs(el) {
   document.querySelectorAll('[onclick*="updateThumbs"]').forEach(b => b.className = 'aspect-square bg-neutral-50');

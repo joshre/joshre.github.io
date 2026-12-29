@@ -71,6 +71,3 @@ bg: bg-neutral-50
 
   </div>
 </div>
-
-<div hidden data-schema='{"@context":"https://schema.org","@type":"Store","name":"Feif","description":"Handmade leather goods from Knoxville, Tennessee.","url":"https://joshre.com/feif","address":{"@type":"PostalAddress","addressLocality":"Knoxville","addressRegion":"TN","addressCountry":"US"}}'></div>
-<script src="/js/beaconed.js"></script>

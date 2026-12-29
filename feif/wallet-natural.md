@@ -65,8 +65,6 @@ bg: bg-white
   </div>
 </div>
 
-<div hidden data-schema='{"@context":"https://schema.org","@type":"Product","name":"Hand-Stitched Leather Wallet | Natural","description":"Hand-stitched leather wallet using natural vegetable-tanned leather and strong waxed cotton thread.","image":["https://joshre.com/images/feif/nw_1.jpg","https://joshre.com/images/feif/nw_2.jpg","https://joshre.com/images/feif/nw_3.jpg","https://joshre.com/images/feif/nw_4.jpg"],"sku":"LW-01-N","brand":{"@type":"Brand","name":"Feif"},"material":"Vegetable-tanned leather","color":"Natural","offers":{"@type":"Offer","url":"https://joshre.com/feif/wallet-natural","priceCurrency":"USD","price":"55.00","availability":"https://schema.org/InStock"}}'></div>
-<script src="/js/beaconed.js"></script>
 <script>
 function updateThumbs(el) {
   document.querySelectorAll('[onclick*="updateThumbs"]').forEach(b => b.className = 'aspect-square bg-neutral-50');
